@@ -1,8 +1,8 @@
 # greeter
 
-A simple Python CLI utilitty that greets users by name.
+A simple Python CLI utility that greets users by name.
 
-## Requirments
+## Requirements
 
 - Python 3.8+
 - pytest (for running tests)
@@ -27,6 +27,6 @@ pip install pytest
 pytest test_greeter.py
 ```
 
-## Lisence
+## License
 
 MIT
